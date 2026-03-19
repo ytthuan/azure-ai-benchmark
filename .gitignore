@@ -187,3 +187,4 @@ custom/tool_handlers.py
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+customer-guide.md

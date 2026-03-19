@@ -92,8 +92,8 @@ Mỗi kịch bản kiểm tra một khía cạnh khác nhau của LLM:
 
 Bảng dưới đây cho thấy thời gian xử lý của **từng lượt** (turn) trong các kịch bản multi-turn. Điều này giúp xác định lượt nào chậm nhất — thường là các lượt có nhiều tool calls hoặc context dài.
 
-| Cấu hình                           |   Lượt (Turn) |   Lần chạy |   TB (s) |   Min (s) |   Max (s) |   P50 (s) |   P95 (s) | TTFT TB (s)   |   TB Prompt Tok |   TB Compl Tok |
-|------------------------------------|---------------|------------|----------|-----------|-----------|-----------|-----------|---------------|-----------------|----------------|
+| Cấu hình (Test Case)                |   Lượt (Turn) |   Lần chạy |   TB (Mean s) |   Min (s) |   Max (s) |   P50 (s) |   P95 (s) | TTFT TB (s)   | TTFT P95 (s)   |   TB Prompt Tok |   TB Compl Tok |
+|-------------------------------------|---------------|------------|---------------|-----------|-----------|-----------|-----------|---------------|----------------|-----------------|----------------|
 | api_key | non-stream | multi_turn  |             0 |          5 |    2.53  |     1.531 |     4.514 |     2.038 |     4.117 | N/A           |            1044 |             98 |
 | api_key | non-stream | multi_turn  |             1 |          5 |    1.444 |     0.843 |     3.39  |     0.957 |     2.94  | N/A           |            1214 |             36 |
 | api_key | non-stream | multi_turn  |             2 |          5 |    1.69  |     1.001 |     2.703 |     1.703 |     2.552 | N/A           |            1364 |             70 |
@@ -115,8 +115,8 @@ Bảng dưới đây cho thấy thời gian xử lý của **từng lượt** (t
 
 Bảng tổng hợp dưới đây tính trung bình của từng lượt trên tất cả các cấu hình multi-turn, giúp nhận diện xu hướng chung.
 
-| Lượt   |   Lần chạy |   TB (s) |   P50 (s) |   P95 (s) |   TTFT TB (s) |
-|--------|------------|----------|-----------|-----------|---------------|
+| Lượt   |   Lần chạy |   TB (Mean s) |   P50 (s) |   P95 (s) | TTFT TB (s)   | TTFT P95 (s)   |
+|--------|------------|---------------|-----------|-----------|---------------|----------------|
 | Lượt 0 |         20 |    2.228 |     2.049 |     3.142 |         1.337 |
 | Lượt 1 |         20 |    1.446 |     1.515 |     2.332 |         1.666 |
 | Lượt 2 |         20 |    1.725 |     1.799 |     2.715 |         1.596 |
@@ -127,7 +127,7 @@ Bảng tổng hợp dưới đây tính trung bình của từng lượt trên t
 <details>
 <summary>Nhấn để xem toàn bộ kết quả từng lần chạy</summary>
 
-| Cấu hình                            |   Lần chạy |   Lượt |   Thời gian (s) | TTFT (s)   |   Prompt Tok |   Compl Tok | Lỗi   |
+| Cấu hình (Test Case)                |   Lần chạy |   Lượt |   Thời gian (s) | TTFT (s)   |   Prompt Tok |   Compl Tok | Lỗi   |
 |-------------------------------------|------------|--------|-----------------|------------|--------------|-------------|-------|
 | api_key | non-stream | greeting     |          1 |      0 |           2.482 | N/A        |         1027 |          94 |       |
 | api_key | non-stream | greeting     |          2 |      0 |           1.917 | N/A        |         1027 |          93 |       |

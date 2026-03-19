@@ -537,7 +537,7 @@ def generate_report(
         lines.append(
             tabulate(
                 err_rows,
-                headers=["Cấu hình", "Lần chạy", "Lượt", "Lỗi"],
+                headers=["Cấu hình (Test Case)", "Lần chạy", "Lượt", "Lỗi"],
                 tablefmt="github",
             )
         )
@@ -552,7 +552,7 @@ def generate_report(
         "<details>\n<summary>Nhấn để xem toàn bộ kết quả từng lần chạy</summary>\n"
     )
     raw_headers = [
-        "Cấu hình",
+        "Cấu hình (Test Case)",
         "Lần chạy",
         "Lượt",
         "Thời gian (s)",
