@@ -168,7 +168,15 @@ cython_debug/
 #.idea/
 
 # Ruff stuff:
+
+# Benchmark output
+report.md
 .ruff_cache/
+
+# Custom user files (examples are tracked)
+custom/system_prompt.txt
+custom/tools.json
+custom/tool_handlers.py
 
 # PyPI configuration file
 .pypirc

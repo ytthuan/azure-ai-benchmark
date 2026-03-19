@@ -1,0 +1,36 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "lookup_order",
+      "description": "Look up an order by its order ID. Returns order details including status, items, and shipping info.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "order_id": {
+            "type": "string",
+            "description": "The unique order identifier (e.g. ORD-20260301-ABC123)."
+          }
+        },
+        "required": ["order_id"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "check_warranty",
+      "description": "Check the warranty status of a product by serial number.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "serial_number": {
+            "type": "string",
+            "description": "Product serial number."
+          }
+        },
+        "required": ["serial_number"]
+      }
+    }
+  }
+]
